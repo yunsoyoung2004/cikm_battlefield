@@ -1,0 +1,2 @@
+﻿N,soft_confirmed_count,soft_confirmed_ratio,edl_confirmed_count,edl_confirmed_ratio,soft_withhold_count,soft_withhold_ratio,edl_recon_count,edl_recon_ratio,edl_report_probable_count,edl_report_confirmed_count,soft_confirmed_to_edl_recon_or_withhold_count,soft_confirmed_to_edl_recon_or_withhold_ratio
+432,326,0.7546296296296297,430,0.9953703703703703,414,0.9583333333333334,393,0.9097222222222222,38,1,300,0.6944444444444444

@@ -1,0 +1,7 @@
+﻿scenario_id,report_control,count,ratio_within_scenario
+S1_clear_route,report_probable,6,0.6
+S1_clear_route,request_additional_recon,2,0.2
+S1_clear_route,withhold_decision,2,0.2
+S2_route_blockage,report_probable,6,0.6
+S2_route_blockage,request_additional_recon,2,0.2
+S2_route_blockage,withhold_decision,1,0.1

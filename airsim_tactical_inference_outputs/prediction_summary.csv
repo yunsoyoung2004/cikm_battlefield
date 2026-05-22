@@ -1,0 +1,16 @@
+﻿field,value,count,ratio
+scenario_id,S1_clear_route,10,0.5263157894736842
+scenario_id,S2_route_blockage,9,0.47368421052631576
+expected_state,clear_route,10,0.5263157894736842
+expected_state,route_blockage,9,0.47368421052631576
+tactical_state,confirmed_enemy_contact,17,0.8947368421052632
+tactical_state,possible_enemy_contact,2,0.10526315789473684
+report_control,withhold_decision,3,0.15789473684210525
+report_control,request_additional_recon,4,0.21052631578947367
+report_control,report_probable,12,0.631578947368421
+risk_level,high_uncertainty,3,0.15789473684210525
+risk_level,moderate_uncertainty,4,0.21052631578947367
+risk_level,low_to_moderate_uncertainty,12,0.631578947368421
+calibration_status,deferred_high_uncertainty,3,0.15789473684210525
+calibration_status,recon_required,4,0.21052631578947367
+calibration_status,probable_report,12,0.631578947368421

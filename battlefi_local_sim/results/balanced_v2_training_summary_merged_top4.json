@@ -1,0 +1,25 @@
+{
+  "data_root": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefi/processed_tactical_manifest_balanced_pair_ready_v2",
+  "pair_root": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefi/processed_tactical_manifest_balanced_pair_ready_v2/paired_images",
+  "train_csv": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefi/processed_tactical_manifest_balanced_pair_ready_v2/csv/train.csv",
+  "val_csv": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefi/processed_tactical_manifest_balanced_pair_ready_v2/csv/val.csv",
+  "test_csv": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefi/processed_tactical_manifest_balanced_pair_ready_v2/csv/test.csv",
+  "remaining_csv": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefield_edl_balanced_v2_8model_screening/remaining_3_balanced_v2_edl_results.csv",
+  "merged_screening_csv": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefield_edl_balanced_v2_8model_screening/all_8model_balanced_v2_edl_screening_results_merged.csv",
+  "precision_csv": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefield_edl_balanced_v2_top4_precision/balanced_v2_top4_softmax_vs_edl_results_merged_top4.csv",
+  "delta_csv": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefield_edl_balanced_v2_top4_precision/balanced_v2_top4_softmax_vs_edl_delta_merged_top4.csv",
+  "top4_models": [
+    "facebook/vit-mae-base",
+    "microsoft/swinv2-tiny-patch4-window8-256",
+    "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "facebook/dinov2-small"
+  ],
+  "log_file": "/workspace/yunsoyoung_cikm_kdd../battlefi/battlefield_edl_balanced_v2_8model_screening/remaining3_merge_top4_live.log",
+  "device": "cuda:0",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.6.0+cu124",
+  "torch_cuda": "12.4",
+  "batch_size": 8,
+  "num_workers": 2,
+  "use_amp": true
+}

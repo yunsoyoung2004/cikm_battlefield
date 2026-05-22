@@ -1,0 +1,16 @@
+﻿field,value,count,ratio
+tactical_state,confirmed_enemy_contact,216,1.0
+tactical_state_top2,possible_enemy_contact,213,0.9861111111111112
+tactical_state_top2,route_blockage,2,0.009259259259259259
+tactical_state_top2,approaching_threat,1,0.004629629629629629
+evidence_level,medium,211,0.9768518518518519
+evidence_level,low,5,0.023148148148148147
+report_control,report_probable,173,0.8009259259259259
+report_control,request_additional_recon,38,0.17592592592592593
+report_control,withhold_decision,5,0.023148148148148147
+risk_level,low_to_moderate_uncertainty,173,0.8009259259259259
+risk_level,moderate_uncertainty,38,0.17592592592592593
+risk_level,high_uncertainty,5,0.023148148148148147
+calibration_status,probable_report,173,0.8009259259259259
+calibration_status,recon_required,38,0.17592592592592593
+calibration_status,deferred_high_uncertainty,5,0.023148148148148147
